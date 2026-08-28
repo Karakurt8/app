@@ -1,0 +1,6 @@
+{
+  "name": "5. Sınıf Din Kültürü: Peygamberlere İman ve Camilerimiz",
+  "description": "5. sınıf Din Kültürü ve Ahlak Bilgisi dersi için interaktif sunumlar, görsel cami keşif rehberi, peygamber kıssaları ve eğitici oyunlar içeren akıllı tahta uyumlu öğrenme platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
